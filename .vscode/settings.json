@@ -1,0 +1,25 @@
+{
+  "files.exclude": {
+    "**/.venv": true,
+    "**/venv": true,
+    "**/node_modules": true,
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.mypy_cache": true,
+    "**/.ruff_cache": true,
+    "data/uploads/**": true,
+    "data/vector_store/**": true,
+    "data/metadata/**": true
+  },
+  "search.exclude": {
+    "**/.venv": true,
+    "**/venv": true,
+    "**/node_modules": true,
+    "**/__pycache__": true,
+    "data/uploads/**": true,
+    "data/vector_store/**": true,
+    "data/metadata/**": true
+  },
+  "files.encoding": "utf8",
+  "files.eol": "\n"
+}
